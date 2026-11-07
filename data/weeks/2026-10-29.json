@@ -971,8 +971,8 @@
    "genres": [],
    "platformIds": {}
   },
-  "n-køddy-g": {
-   "id": "n-køddy-g",
+  "4N1uqOIvymj2CbBSH33cks": {
+   "id": "4N1uqOIvymj2CbBSH33cks",
    "name": "Køddy G",
    "image": null,
    "country": null,
@@ -3473,8 +3473,8 @@
    "image": null,
    "platformIds": {}
   },
-  "n-illit--youre-under-arrest": {
-   "id": "n-illit--youre-under-arrest",
+  "sp-0pMoUGdpD8nupNP1mSdZUn": {
+   "id": "sp-0pMoUGdpD8nupNP1mSdZUn",
    "title": "You’re Under Arrest",
    "artistIds": [
     "36cgvBn0aadzOijnjjwqMN"
@@ -3753,11 +3753,11 @@
    "image": null,
    "platformIds": {}
   },
-  "n-køddy-g--peli-de-terror": {
-   "id": "n-køddy-g--peli-de-terror",
+  "sp-23XDZWXMOiRrm0qoKXCPbf": {
+   "id": "sp-23XDZWXMOiRrm0qoKXCPbf",
    "title": "Peli De Terror",
    "artistIds": [
-    "n-køddy-g"
+    "4N1uqOIvymj2CbBSH33cks"
    ],
    "isrc": null,
    "image": null,
@@ -3767,7 +3767,7 @@
    "id": "n-køddy-g--hagalo",
    "title": "Hagalo",
    "artistIds": [
-    "n-køddy-g"
+    "4N1uqOIvymj2CbBSH33cks"
    ],
    "isrc": null,
    "image": null,
@@ -7674,7 +7674,7 @@
    "artistId": "36cgvBn0aadzOijnjjwqMN",
    "topSongIds": [
     "n-illit--its-me",
-    "n-illit--youre-under-arrest",
+    "sp-0pMoUGdpD8nupNP1mSdZUn",
     "sp-6fl4Gu0lJm5hc8FM5JzCZD"
    ],
    "topSongs": [
@@ -9596,9 +9596,9 @@
    }
   },
   {
-   "artistId": "n-køddy-g",
+   "artistId": "4N1uqOIvymj2CbBSH33cks",
    "topSongIds": [
-    "n-køddy-g--peli-de-terror",
+    "sp-23XDZWXMOiRrm0qoKXCPbf",
     "n-køddy-g--hagalo"
    ],
    "topSongs": [
