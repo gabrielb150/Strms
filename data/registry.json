@@ -346,6 +346,12 @@
     "spotify": "1U1el3k54VvEUzo3ybLPlM"
    }
   },
+  "1WtceoonufhxRc6AnUSbat": {
+   "name": "Season 25",
+   "platformIds": {
+    "spotify": "1WtceoonufhxRc6AnUSbat"
+   }
+  },
   "1XEVu7gdRFfzEFqsPrancH": {
    "country": "ES",
    "name": "rusowsky",
@@ -580,6 +586,12 @@
     "spotify": "2DlGxzQSjYe5N6G9nkYghR"
    }
   },
+  "2FXC3k01G6Gw61bmprjgqS": {
+   "name": "Hozier",
+   "platformIds": {
+    "spotify": "2FXC3k01G6Gw61bmprjgqS"
+   }
+  },
   "2HPaUgqeutzr3jx5a9WyDV": {
    "country": "CA",
    "name": "PARTYNEXTDOOR",
@@ -769,6 +781,12 @@
     "spotify": "37w38cCSGgKLdayTRjna4W"
    }
   },
+  "38EmEgXkgK51MT2tPY0EoC": {
+   "name": "Bobby Helms",
+   "platformIds": {
+    "spotify": "38EmEgXkgK51MT2tPY0EoC"
+   }
+  },
   "3AA28KZvwAUcZuOKwyblJQ": {
    "country": "GB",
    "name": "Gorillaz",
@@ -781,6 +799,13 @@
    "name": "The Script",
    "platformIds": {
     "spotify": "3AQRLZ9PuTAozP28Skbq8V"
+   }
+  },
+  "3BmGtnKgCSGYIUhmivXKWX": {
+   "country": "US",
+   "name": "Kelly Clarkson",
+   "platformIds": {
+    "spotify": "3BmGtnKgCSGYIUhmivXKWX"
    }
   },
   "3CIRif6ZAedT7kZSPvj2A4": {
@@ -861,6 +886,12 @@
    "name": "Drake",
    "platformIds": {
     "spotify": "3TVXtAsR1Inumwj472S9r4"
+   }
+  },
+  "3YQKmKGau1PzlVlkL1iodx": {
+   "name": "Twenty One Pilots",
+   "platformIds": {
+    "spotify": "3YQKmKGau1PzlVlkL1iodx"
    }
   },
   "3c0gDdb9lhnHGFtP4prQpn": {
@@ -1710,6 +1741,12 @@
     "spotify": "74KM79TiuVKeVCqs8QtB0B"
    }
   },
+  "74XFHRwlV6OrjEM0A2NCMF": {
+   "name": "Paramore",
+   "platformIds": {
+    "spotify": "74XFHRwlV6OrjEM0A2NCMF"
+   }
+  },
   "779v40cWIJUUoIDtC1IGaF": {
    "name": "MIYEON",
    "platformIds": {
@@ -1965,6 +2002,10 @@
    "name": "CLOSE YOUR EYES",
    "platformIds": {}
   },
+  "n-daddy-yankee": {
+   "name": "Daddy Yankee",
+   "platformIds": {}
+  },
   "n-dalvin-la-melodia": {
    "name": "Dalvin La Melodia",
    "platformIds": {}
@@ -2033,6 +2074,10 @@
    "name": "Karan Aujla",
    "platformIds": {}
   },
+  "n-khesari-lal-yadav": {
+   "name": "Khesari Lal Yadav",
+   "platformIds": {}
+  },
   "n-kickflip": {
    "name": "KickFlip",
    "platformIds": {}
@@ -2071,6 +2116,10 @@
   },
   "n-netto-brito": {
    "name": "Netto Brito",
+   "platformIds": {}
+  },
+  "n-ninho": {
+   "name": "Ninho",
    "platformIds": {}
   },
   "n-nont-tanont": {
@@ -2121,6 +2170,10 @@
    "name": "ROSALÍA",
    "platformIds": {}
   },
+  "n-sachin-jigar": {
+   "name": "Sachin-Jigar",
+   "platformIds": {}
+  },
   "n-sadhu-tiwari": {
    "name": "Sadhu Tiwari",
    "platformIds": {}
@@ -2131,6 +2184,10 @@
   },
   "n-satinder-sartaaj": {
    "name": "Satinder Sartaaj",
+   "platformIds": {}
+  },
+  "n-sdm": {
+   "name": "SDM",
    "platformIds": {}
   },
   "n-shashwat-sachdev": {
@@ -2217,6 +2274,7 @@
    "n-ella-langley--be-her": "sp-13HD3tYTiz8oSRxWzXEq7g",
    "n-hugel--movin-to-the-sun": "sp-4vTsKN15Kqo3Geo9r7FhAN",
    "n-illit--youre-under-arrest": "sp-0pMoUGdpD8nupNP1mSdZUn",
+   "n-illit--체포하겠어": "sp-30T1Q5lsYzCEKzifUWwFWM",
    "n-katseye--hootie-frutti": "sp-6oUUmBcUbZa5O48V5pjgAD",
    "n-køddy-g--peli-de-terror": "sp-23XDZWXMOiRrm0qoKXCPbf",
    "n-lenin-ramirez--todo-lo-fue": "sp-0Sa8aRfGckW0qUGLrBwoBG",
@@ -2466,6 +2524,22 @@
    "platformIds": {},
    "title": "Diva"
   },
+  "n-daddy-yankee--botz": {
+   "artistIds": [
+    "n-daddy-yankee"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "BOTZ"
+  },
+  "n-daddy-yankee--pokito": {
+   "artistIds": [
+    "n-daddy-yankee"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "POKITO"
+  },
   "n-dua-lipa--new-rules": {
    "artistIds": [
     "6M2wZ9GZgrQXHCFfjv46we"
@@ -2620,6 +2694,14 @@
    "platformIds": {},
    "title": "Ya Fue"
   },
+  "n-himesh-reshammiya--dard-e-dil-dard-e-jigar": {
+   "artistIds": [
+    "n-himesh-reshammiya"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Dard-E-Dil Dard-E-Jigar"
+  },
   "n-himesh-reshammiya--do-din-ki-zindagi": {
    "artistIds": [
     "n-himesh-reshammiya"
@@ -2651,14 +2733,6 @@
    "isrc": null,
    "platformIds": {},
    "title": "It's Me"
-  },
-  "n-illit--체포하겠어": {
-   "artistIds": [
-    "36cgvBn0aadzOijnjjwqMN"
-   ],
-   "isrc": null,
-   "platformIds": {},
-   "title": "체포하겠어"
   },
   "n-iu--dear-my-crazy-soulmate": {
    "artistIds": [
@@ -2723,6 +2797,30 @@
    "isrc": null,
    "platformIds": {},
    "title": "Gnarly"
+  },
+  "n-khesari-lal-yadav--4-kilo": {
+   "artistIds": [
+    "n-khesari-lal-yadav"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "4 Kilo"
+  },
+  "n-khesari-lal-yadav--case-teri-rani-ladegi": {
+   "artistIds": [
+    "n-khesari-lal-yadav"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Case Teri Rani Ladegi"
+  },
+  "n-khesari-lal-yadav--photauwa-leke-hath-me": {
+   "artistIds": [
+    "n-khesari-lal-yadav"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Photauwa Leke Hath Me"
   },
   "n-kiss-of-life--sweat": {
    "artistIds": [
@@ -2916,6 +3014,14 @@
    "platformIds": {},
    "title": "Stick Season"
   },
+  "n-noah-kahan--the-great-divide": {
+   "artistIds": [
+    "2RQXRUsr4IW1f3mKyKsy4B"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "The Great Divide"
+  },
   "n-oliver-tree--life-goes-on": {
    "artistIds": [
     "n-oliver-tree"
@@ -3036,6 +3142,14 @@
    "platformIds": {},
    "title": "हीरा के रिंग"
   },
+  "n-sachin-jigar--tu-mil-jaaye": {
+   "artistIds": [
+    "n-sachin-jigar"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Tu Mil Jaaye"
+  },
   "n-sadhu-tiwari--parvati": {
    "artistIds": [
     "n-sadhu-tiwari"
@@ -3051,6 +3165,14 @@
    "isrc": null,
    "platformIds": {},
    "title": "Alaakaa Loova"
+  },
+  "n-sai-abhyankkar--magale": {
+   "artistIds": [
+    "n-sai-abhyankkar"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Magale (From \"Baththa\")"
   },
   "n-sai-abhyankkar--ooroda-oththa-don": {
    "artistIds": [
@@ -3091,6 +3213,31 @@
    "isrc": null,
    "platformIds": {},
    "title": "गुज़ारिश"
+  },
+  "n-sdm--bantu-mentalite": {
+   "artistIds": [
+    "n-sdm",
+    "n-ninho"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "BANTU MENTALITÉ"
+  },
+  "n-sdm--ca-chauffe": {
+   "artistIds": [
+    "n-sdm"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "ÇA CHAUFFE"
+  },
+  "n-sdm--reel": {
+   "artistIds": [
+    "n-sdm"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "RÉEL"
   },
   "n-shakira--waka-waka": {
    "artistIds": [
@@ -3620,6 +3767,16 @@
    },
    "title": "Titanium"
   },
+  "sp-0lizgQ7Qw35od7CYaoMBZb": {
+   "artistIds": [
+    "66CXWjxzNUsdJxJ2JdwvnR"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "0lizgQ7Qw35od7CYaoMBZb"
+   },
+   "title": "Santa Tell Me"
+  },
   "sp-0ll8uFnc0nANY35E0Lfxvg": {
    "artistIds": [
     "53A0W3U0s8diEn9RhXQhVz"
@@ -3783,6 +3940,16 @@
     "spotify": "17phhZDn6oGtzMe56NuWvj"
    },
    "title": "Lose Control"
+  },
+  "sp-1ApUYfDejOBvrTnar2Wyf3": {
+   "artistIds": [
+    "1WtceoonufhxRc6AnUSbat"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "1ApUYfDejOBvrTnar2Wyf3"
+   },
+   "title": "Shotta's."
   },
   "sp-1BdI8NEvZx61tnkbuAxC5x": {
    "artistIds": [
@@ -4639,6 +4806,16 @@
    },
    "title": "Umbrella"
   },
+  "sp-30T1Q5lsYzCEKzifUWwFWM": {
+   "artistIds": [
+    "36cgvBn0aadzOijnjjwqMN"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "30T1Q5lsYzCEKzifUWwFWM"
+   },
+   "title": "체포하겠어"
+  },
   "sp-30VrBsh1STRBoIrhQOAwzK": {
    "artistIds": [
     "5pKCCKE2ajJHZ9KAiaK11H"
@@ -4730,6 +4907,16 @@
     "spotify": "3C0nOe05EIt1390bVABLyN"
    },
    "title": "On The Floor"
+  },
+  "sp-3CRDbSIZ4r5MsZ0YwxuEkn": {
+   "artistIds": [
+    "3YQKmKGau1PzlVlkL1iodx"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3CRDbSIZ4r5MsZ0YwxuEkn"
+   },
+   "title": "Stressed Out"
   },
   "sp-3GCdLUSnKSMJhs4Tj6CV3s": {
    "artistIds": [
@@ -4836,6 +5023,16 @@
    },
    "title": "Hips Don't Lie"
   },
+  "sp-3dYD57lRAUcMHufyqn9GcI": {
+   "artistIds": [
+    "2FXC3k01G6Gw61bmprjgqS"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3dYD57lRAUcMHufyqn9GcI"
+   },
+   "title": "Take Me To Church"
+  },
   "sp-3fRCAPMMZ8l8P9YKI6OCzD": {
    "artistIds": [
     "1McMsnEElThX1knmY4oliG"
@@ -4907,6 +5104,26 @@
     "spotify": "3kXoKlD84c6OmIcOLfrfEs"
    },
    "title": "September"
+  },
+  "sp-3lIHa4fUwNKOCSS5k3Za0i": {
+   "artistIds": [
+    "57vWImR43h4CaDao012Ofp"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3lIHa4fUwNKOCSS5k3Za0i"
+   },
+   "title": "nothing"
+  },
+  "sp-3nAp4IvdMPPWEH9uuXFFV5": {
+   "artistIds": [
+    "3BmGtnKgCSGYIUhmivXKWX"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3nAp4IvdMPPWEH9uuXFFV5"
+   },
+   "title": "Underneath the Tree"
   },
   "sp-3nqqDo8CcCLke3ZoTgiOKf": {
    "artistIds": [
@@ -5190,6 +5407,16 @@
    },
    "title": "Everybody Wants To Rule The World"
   },
+  "sp-4UjYZS6Jbt3lee27qmiNOu": {
+   "artistIds": [
+    "1McMsnEElThX1knmY4oliG"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "4UjYZS6Jbt3lee27qmiNOu"
+   },
+   "title": "take me home (4 christmas)"
+  },
   "sp-4WFgvKVfEhb3IUAFGrutTR": {
    "artistIds": [
     "5RTLRtXjbXI2lSXc6jxlAz"
@@ -5436,6 +5663,17 @@
     "spotify": "53qkszfgztIvkFyF31GfdQ"
    },
    "title": "Dreams - 2001 Remaster"
+  },
+  "sp-54PbBpquVfhfrwRwvjSXbI": {
+   "artistIds": [
+    "6VuMaDnrHyPL1p4EHjYLi7",
+    "0C8ZW7ezQVs4URX5aX7Kqx"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "54PbBpquVfhfrwRwvjSXbI"
+   },
+   "title": "We Don't Talk Anymore"
   },
   "sp-554p4ro2rs7dHqGPwQX67H": {
    "artistIds": [
@@ -6312,6 +6550,16 @@
    },
    "title": "Billie Jean"
   },
+  "sp-7JIuqL4ZqkpfGKQhYlrirs": {
+   "artistIds": [
+    "74XFHRwlV6OrjEM0A2NCMF"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "7JIuqL4ZqkpfGKQhYlrirs"
+   },
+   "title": "The Only Exception"
+  },
   "sp-7KA4W4McWYRpgf0fWsJZWB": {
    "artistIds": [
     "4V8LLVI7PbaPR0K2TGSxFF",
@@ -6322,6 +6570,16 @@
     "spotify": "7KA4W4McWYRpgf0fWsJZWB"
    },
    "title": "See You Again"
+  },
+  "sp-7MOO89Qv9AV7VZkt5mcqA8": {
+   "artistIds": [
+    "6P5NO5hzJbuOqSdyPB7SJM"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "7MOO89Qv9AV7VZkt5mcqA8"
+   },
+   "title": "Stop The Wedding!"
   },
   "sp-7MXVkk9YMctZqd1Srtv4MB": {
    "artistIds": [
@@ -6508,6 +6766,16 @@
    },
    "title": "Great Expectation"
   },
+  "sp-7uoFMmxln0GPXQ0AcCBXRq": {
+   "artistIds": [
+    "5WUlDfRSoLAfcVSX1WnrxN"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "7uoFMmxln0GPXQ0AcCBXRq"
+   },
+   "title": "Snowman"
+  },
   "sp-7uolkTLavH97itenLjNmx9": {
    "artistIds": [
     "04gDigrS5kc9YWfZHwBETP"
@@ -6527,6 +6795,16 @@
     "spotify": "7uxkx8HPBYkJKcimOyggUM"
    },
    "title": "Cleveland!"
+  },
+  "sp-7vQbuQcyTflfCIOu3Uzzya": {
+   "artistIds": [
+    "38EmEgXkgK51MT2tPY0EoC"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "7vQbuQcyTflfCIOu3Uzzya"
+   },
+   "title": "Jingle Bell Rock"
   },
   "sp-7w5AOd6HrDIHewHfpABEss": {
    "artistIds": [
