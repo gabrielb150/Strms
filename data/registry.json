@@ -277,6 +277,13 @@
     "spotify": "1GE8jiWTAhX18vP7Wqxig9"
    }
   },
+  "1GxkXlMwML1oSg5eLPiAz3": {
+   "country": "CA",
+   "name": "Michael Bublé",
+   "platformIds": {
+    "spotify": "1GxkXlMwML1oSg5eLPiAz3"
+   }
+  },
   "1H6X7yhnXZg73f9bssaj1Q": {
    "country": "ES",
    "name": "Judeline",
@@ -660,6 +667,12 @@
     "spotify": "2cPqdH7XMvwaBJEVjheH8g"
    }
   },
+  "2eam0iDomRHGBypaDQLwWI": {
+   "name": "Bleachers",
+   "platformIds": {
+    "spotify": "2eam0iDomRHGBypaDQLwWI"
+   }
+  },
   "2iDVt6mFbtbDEZG5ax0dTi": {
    "country": "ID",
    "name": "Tulus",
@@ -782,6 +795,7 @@
    }
   },
   "38EmEgXkgK51MT2tPY0EoC": {
+   "country": "US",
    "name": "Bobby Helms",
    "platformIds": {
     "spotify": "38EmEgXkgK51MT2tPY0EoC"
@@ -1121,6 +1135,13 @@
     "spotify": "4bthk9UfsYUYdcFyqxmSUU"
    }
   },
+  "4cPHsZM98sKzmV26wlwD2W": {
+   "country": "US",
+   "name": "Brenda Lee",
+   "platformIds": {
+    "spotify": "4cPHsZM98sKzmV26wlwD2W"
+   }
+  },
   "4e0nWw2r4BoQSKPQ2zpU13": {
    "country": "US",
    "name": "Ray Dalton",
@@ -1196,6 +1217,13 @@
     "spotify": "4q3ewBCX7sLwd24euuV69X"
    }
   },
+  "4sj6D0zlMOl25nprDJBiU9": {
+   "country": "US",
+   "name": "Andy Williams",
+   "platformIds": {
+    "spotify": "4sj6D0zlMOl25nprDJBiU9"
+   }
+  },
   "4tZwfgrHOc3mvqYlEYSvVi": {
    "country": "FR",
    "name": "Daft Punk",
@@ -1241,6 +1269,12 @@
    "name": "DJ Snake",
    "platformIds": {
     "spotify": "540vIaP2JwjQb9dm3aArA4"
+   }
+  },
+  "574Sftrqpo7OKHWPXprSMx": {
+   "name": "Al-Ghazali",
+   "platformIds": {
+    "spotify": "574Sftrqpo7OKHWPXprSMx"
    }
   },
   "57vWImR43h4CaDao012Ofp": {
@@ -1359,6 +1393,7 @@
    }
   },
   "5WUlDfRSoLAfcVSX1WnrxN": {
+   "country": "AU",
    "name": "Sia",
    "platformIds": {
     "spotify": "5WUlDfRSoLAfcVSX1WnrxN"
@@ -1532,6 +1567,12 @@
    "name": "Ella Langley",
    "platformIds": {
     "spotify": "6BRxQ8cD3eqnrVj6WKDok8"
+   }
+  },
+  "6CWTBjOJK75cTE8Xv8u1kj": {
+   "name": "Feist",
+   "platformIds": {
+    "spotify": "6CWTBjOJK75cTE8Xv8u1kj"
    }
   },
   "6Ip8FS7vWT1uKkJSweANQK": {
@@ -2014,6 +2055,10 @@
    "name": "El Rabbanito",
    "platformIds": {}
   },
+  "n-elton-john": {
+   "name": "Elton John",
+   "platformIds": {}
+  },
   "n-eypio": {
    "name": "Eypio",
    "platformIds": {}
@@ -2046,6 +2091,10 @@
    "name": "Hasan Raheem",
    "platformIds": {}
   },
+  "n-haze": {
+   "name": "Haze",
+   "platformIds": {}
+  },
   "n-herencia-de-grandes": {
    "name": "Herencia De Grandes",
    "platformIds": {}
@@ -2074,6 +2123,10 @@
    "name": "Karan Aujla",
    "platformIds": {}
   },
+  "n-kay-d": {
+   "name": "Kay D",
+   "platformIds": {}
+  },
   "n-khesari-lal-yadav": {
    "name": "Khesari Lal Yadav",
    "platformIds": {}
@@ -2088,6 +2141,10 @@
   },
   "n-m-lk": {
    "name": "M!LK",
+   "platformIds": {}
+  },
+  "n-masoom-sharma": {
+   "name": "Masoom Sharma",
    "platformIds": {}
   },
   "n-mirjalol-nematov": {
@@ -2386,6 +2443,15 @@
    "platformIds": {},
    "title": "Sammakka"
   },
+  "n-anuel-aa--amanece": {
+   "artistIds": [
+    "2R21vXR83lH98kGeO99Y66",
+    "n-haze"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Amanece"
+  },
   "n-anuel-aa--vuelve": {
    "artistIds": [
     "2R21vXR83lH98kGeO99Y66"
@@ -2540,6 +2606,14 @@
    "platformIds": {},
    "title": "POKITO"
   },
+  "n-dua-lipa--go-easy": {
+   "artistIds": [
+    "6M2wZ9GZgrQXHCFfjv46we"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Go Easy"
+  },
   "n-dua-lipa--new-rules": {
    "artistIds": [
     "6M2wZ9GZgrQXHCFfjv46we"
@@ -2547,6 +2621,15 @@
    "isrc": null,
    "platformIds": {},
    "title": "New Rules"
+  },
+  "n-ed-sheeran--merry-christmas": {
+   "artistIds": [
+    "6eUKZXaKkcviH0Ku9w2n3V",
+    "n-elton-john"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Merry Christmas"
   },
   "n-el-bogueto--cuando-no-era-cantante-remix": {
    "artistIds": [
@@ -2758,6 +2841,14 @@
    "platformIds": {},
    "title": "FALLEN ANGEL"
   },
+  "n-justice--starting-from-zero": {
+   "artistIds": [
+    "1gR0gsQYfi6joyO1dlp76N"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Starting From Zero"
+  },
   "n-jyotica-tangri--ishq-de-fanniyar": {
    "artistIds": [
     "n-jyotica-tangri"
@@ -2910,6 +3001,31 @@
    "platformIds": {},
    "title": "Toz Pembe"
   },
+  "n-masoom-sharma--mithe-tere-bol-pari": {
+   "artistIds": [
+    "n-masoom-sharma"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Mithe Tere Bol Pari"
+  },
+  "n-masoom-sharma--nach-bindani-dj-pe": {
+   "artistIds": [
+    "n-masoom-sharma"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Nach Bindani Dj Pe"
+  },
+  "n-masoom-sharma--teri-ramjhol-bole-gi": {
+   "artistIds": [
+    "n-masoom-sharma",
+    "n-kay-d"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Teri Ramjhol Bole Gi"
+  },
   "n-michael-jackson--thriller-7": {
    "artistIds": [
     "3fMbdgg4jU18AjLCKBhRSm"
@@ -2989,6 +3105,14 @@
    "isrc": null,
    "platformIds": {},
    "title": "クスシキ"
+  },
+  "n-natanael-cano--mar-azul": {
+   "artistIds": [
+    "0elWFr7TW8piilVRYJUe4P"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Mar Azul"
   },
   "n-naykilla--kasih-aba-aba": {
    "artistIds": [
@@ -3133,6 +3257,14 @@
    "isrc": null,
    "platformIds": {},
    "title": "Vardi Ke Power"
+  },
+  "n-raushan-rohi--ल-ट-र-ह": {
+   "artistIds": [
+    "n-raushan-rohi"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "लूटेरे है"
   },
   "n-raushan-rohi--ह-र-क-र-ग": {
    "artistIds": [
@@ -3392,6 +3524,22 @@
    "isrc": null,
    "platformIds": {},
    "title": "DUPATTA SARAK RAHA HAI"
+  },
+  "n-udit-narayan--sajan-tumse-pyar": {
+   "artistIds": [
+    "n-udit-narayan"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Sajan Tumse Pyar"
+  },
+  "n-udit-narayan--आई-ह-द-व-ल-स-न-ज-घरव-ल": {
+   "artistIds": [
+    "n-udit-narayan"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "आई है दिवाली सुनो जी घरवाली"
   },
   "n-xamdam-sobirov--пешта": {
    "artistIds": [
@@ -3663,6 +3811,16 @@
     "spotify": "0UHB9METy4VCXNgkcGqHqS"
    },
    "title": "Kiss It Better"
+  },
+  "sp-0UOG0zUn7t8m8QcxfzR7AH": {
+   "artistIds": [
+    "2eam0iDomRHGBypaDQLwWI"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "0UOG0zUn7t8m8QcxfzR7AH"
+   },
+   "title": "Merry Christmas, Please Don't Call"
   },
   "sp-0VjIjW4GlUZAMYd2vXMi3b": {
    "artistIds": [
@@ -4018,6 +4176,16 @@
    },
    "title": "Tití Me Preguntó"
   },
+  "sp-1IcR6RlgvDczfvoWJSSY2A": {
+   "artistIds": [
+    "4sj6D0zlMOl25nprDJBiU9"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "1IcR6RlgvDczfvoWJSSY2A"
+   },
+   "title": "It's the Most Wonderful Time of the Year"
+  },
   "sp-1JSTJqkT5qHq8MDJnJbRE1": {
    "artistIds": [
     "5NGO30tJxFlKixkPSgXcFE"
@@ -4264,6 +4432,16 @@
    },
    "title": "Lush Life"
   },
+  "sp-1rv46mRwDqMEhOBZ7vODg3": {
+   "artistIds": [
+    "1GxkXlMwML1oSg5eLPiAz3"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "1rv46mRwDqMEhOBZ7vODg3"
+   },
+   "title": "It's Beginning to Look a Lot like Christmas"
+  },
   "sp-1sUdq3kWa9dJXHu3eYOUll": {
    "artistIds": [
     "5fmvGUlMVgmnCn45f1he7d"
@@ -4461,6 +4639,16 @@
    },
    "title": "Only Girl (In The World)"
   },
+  "sp-2EjXfH91m7f8HiJN1yQg97": {
+   "artistIds": [
+    "4cPHsZM98sKzmV26wlwD2W"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "2EjXfH91m7f8HiJN1yQg97"
+   },
+   "title": "Rockin' Around The Christmas Tree"
+  },
   "sp-2FRnf9qhLbvw8fu4IBXx78": {
    "artistIds": [
     "5lpH0xAS4fVfLkACg9DAuM"
@@ -4638,6 +4826,16 @@
     "spotify": "2gbEvM5IwVIwJFpTVPUXV5"
    },
    "title": "Cuida do Pet"
+  },
+  "sp-2hxXNu9FBZwcGQ6FnECOVH": {
+   "artistIds": [
+    "7gZu6kPnY9enEi5FvgTO4F"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "2hxXNu9FBZwcGQ6FnECOVH"
+   },
+   "title": "Eu Me Rendo - Ao Vivo"
   },
   "sp-2igwFfvr1OAGX9SKDCPBwO": {
    "artistIds": [
@@ -5447,6 +5645,16 @@
    },
    "title": "expectations"
   },
+  "sp-4fQVQKIiidREPI0MhFEuDn": {
+   "artistIds": [
+    "6CWTBjOJK75cTE8Xv8u1kj"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "4fQVQKIiidREPI0MhFEuDn"
+   },
+   "title": "My Moon My Man"
+  },
   "sp-4iLqG9SeJSnt0cSPICSjxv": {
    "artistIds": [
     "6VuMaDnrHyPL1p4EHjYLi7"
@@ -5800,6 +6008,16 @@
    },
    "title": "ZIZI"
   },
+  "sp-5CZ40GBx1sQ9agT82CLQCT": {
+   "artistIds": [
+    "1McMsnEElThX1knmY4oliG"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "5CZ40GBx1sQ9agT82CLQCT"
+   },
+   "title": "traitor"
+  },
   "sp-5FVd6KXrgO9B3JPmC8OPst": {
    "artistIds": [
     "7Ln80lUS6He07XvHI8qqHH"
@@ -5809,6 +6027,17 @@
     "spotify": "5FVd6KXrgO9B3JPmC8OPst"
    },
    "title": "Do I Wanna Know?"
+  },
+  "sp-5J4ZkQpzMUFojo1CtAZYpn": {
+   "artistIds": [
+    "66CXWjxzNUsdJxJ2JdwvnR",
+    "1Xyo4u8uXC1ZmMpatF05PJ"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "5J4ZkQpzMUFojo1CtAZYpn"
+   },
+   "title": "Love Me Harder"
   },
   "sp-5O2P9iiztwhomNh8xkR9lJ": {
    "artistIds": [
@@ -6013,6 +6242,16 @@
     "spotify": "5y2ijHECwFYWqcAHKTZgzD"
    },
    "title": "Risk It All"
+  },
+  "sp-5yUjO084QWrMxM4EqpgWFr": {
+   "artistIds": [
+    "574Sftrqpo7OKHWPXprSMx"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "5yUjO084QWrMxM4EqpgWFr"
+   },
+   "title": "Amnesia"
   },
   "sp-5yvVYFDUpbnjcnRBgjwTzM": {
    "artistIds": [
