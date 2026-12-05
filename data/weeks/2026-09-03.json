@@ -998,8 +998,8 @@
     "spotify": "33ScadVnbm2X8kkUqOkC6Z"
    }
   },
-  "n-peso-pluma": {
-   "id": "n-peso-pluma",
+  "12GqGscKJx3aE4t07u7eVZ": {
+   "id": "12GqGscKJx3aE4t07u7eVZ",
    "name": "Peso Pluma",
    "image": null,
    "country": null,
@@ -3475,7 +3475,7 @@
    "id": "n-peso-pluma--dano",
    "title": "daño",
    "artistIds": [
-    "n-peso-pluma"
+    "12GqGscKJx3aE4t07u7eVZ"
    ],
    "isrc": null,
    "image": null,
@@ -3485,7 +3485,7 @@
    "id": "n-peso-pluma--tu-con-el",
    "title": "tu con el",
    "artistIds": [
-    "n-peso-pluma"
+    "12GqGscKJx3aE4t07u7eVZ"
    ],
    "isrc": null,
    "image": null,
@@ -3495,7 +3495,7 @@
    "id": "n-peso-pluma--chiclona",
    "title": "chiclona",
    "artistIds": [
-    "n-peso-pluma"
+    "12GqGscKJx3aE4t07u7eVZ"
    ],
    "isrc": null,
    "image": null,
@@ -8690,7 +8690,7 @@
    }
   },
   {
-   "artistId": "n-peso-pluma",
+   "artistId": "12GqGscKJx3aE4t07u7eVZ",
    "topSongIds": [
     "n-peso-pluma--dano",
     "n-peso-pluma--tu-con-el",

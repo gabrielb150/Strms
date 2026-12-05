@@ -1,0 +1,1949 @@
+{
+ "week": "2026-12-03",
+ "generatedAt": "2026-12-05T00:21:56.530Z",
+ "unmatched": [
+  {
+   "platform": "apple",
+   "raw": "Don Toliver - VOGUE",
+   "rank": 32,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-toliver--vogue"
+  },
+  {
+   "platform": "apple",
+   "raw": "Don Toliver - CENTERSTAGE",
+   "rank": 37,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-toliver--centerstage"
+  },
+  {
+   "platform": "apple",
+   "raw": "BESTie - Love Options",
+   "rank": 39,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bestie--love-options"
+  },
+  {
+   "platform": "apple",
+   "raw": "Don Toliver - $100,000,000",
+   "rank": 45,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-toliver--s100-000-000"
+  },
+  {
+   "platform": "apple",
+   "raw": "The Weeknd - Hong Kong",
+   "rank": 49,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-the-weeknd--hong-kong"
+  },
+  {
+   "platform": "apple",
+   "raw": "Elton John - Step Into Christmas",
+   "rank": 50,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-elton-john--step-into-christmas"
+  },
+  {
+   "platform": "apple",
+   "raw": "Jonas Brothers - Like It's Christmas",
+   "rank": 55,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-jonas-brothers--like-its-christmas"
+  },
+  {
+   "platform": "apple",
+   "raw": "CODE KUNST - Love is Blind",
+   "rank": 57,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-code-kunst--love-is-blind"
+  },
+  {
+   "platform": "apple",
+   "raw": "Don Toliver - NEW LIFE",
+   "rank": 60,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-toliver--new-life"
+  },
+  {
+   "platform": "apple",
+   "raw": "Bad Bunny - Yonaguni",
+   "rank": 62,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bad-bunny--yonaguni"
+  },
+  {
+   "platform": "apple",
+   "raw": "The Pogues - Fairytale of New York",
+   "rank": 63,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-the-pogues--fairytale-of-new-york"
+  },
+  {
+   "platform": "apple",
+   "raw": "Slade - Merry Xmas Everybody",
+   "rank": 64,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-slade--merry-xmas-everybody"
+  },
+  {
+   "platform": "apple",
+   "raw": "Icegergert & A-THIS 52 - Не виновен",
+   "rank": 77,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-icegergert--не-виновен"
+  },
+  {
+   "platform": "apple",
+   "raw": "Sampagne - 365",
+   "rank": 79,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sampagne--365"
+  },
+  {
+   "platform": "apple",
+   "raw": "Slayyyter - brand new chanel$",
+   "rank": 82,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-slayyyter--brand-new-chanels"
+  },
+  {
+   "platform": "apple",
+   "raw": "L2B - Dedans",
+   "rank": 86,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-l2b--dedans"
+  },
+  {
+   "platform": "apple",
+   "raw": "Leona Lewis - One More Sleep",
+   "rank": 88,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-leona-lewis--one-more-sleep"
+  },
+  {
+   "platform": "apple",
+   "raw": "Britney Spears - My Only Wish",
+   "rank": 95,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-britney-spears--my-only-wish"
+  },
+  {
+   "platform": "apple",
+   "raw": "Cheema Y & Gur Sidhu - Luxury",
+   "rank": 97,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-cheema-y--luxury"
+  },
+  {
+   "platform": "apple",
+   "raw": "Don Toliver - MSG",
+   "rank": 98,
+   "value": null,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-toliver--msg"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Shubham Raj - Nachiab Hathiyar Se",
+   "rank": null,
+   "value": 13397711,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-shubham-raj--nachiab-hathiyar-se"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Srishti Bharti - गुलाबी नगर",
+   "rank": null,
+   "value": 12164833,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-srishti-bharti--ग-ल-ब-नगर"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Mabel Matiz - Umrumdışı",
+   "rank": null,
+   "value": 12039360,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mabel-matiz--umrumdısı"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Netto Brito - Mega Hair (Ao Vivo)",
+   "rank": null,
+   "value": 10096128,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-netto-brito--mega-hair-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Bintu Pabra - Kabze",
+   "rank": null,
+   "value": 9570183,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bintu-pabra--kabze"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Mitta Ror - Sheesha (Aakhya Mai Aakh Ghali Jo Bairan)",
+   "rank": null,
+   "value": 9129807,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mitta-ror--sheesha"
+  },
+  {
+   "platform": "youtube",
+   "raw": "RESCENE - With",
+   "rank": null,
+   "value": 9067146,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-rescene--with"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Duryodhan Rana - Filam",
+   "rank": null,
+   "value": 8296696,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-duryodhan-rana--filam"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Vin WRLD - No Snitching",
+   "rank": null,
+   "value": 7877004,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-vin-wrld--no-snitching"
+  },
+  {
+   "platform": "youtube",
+   "raw": "MEOMURU - 꿈꾸던 어른이 되었나요?",
+   "rank": null,
+   "value": 7728723,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-meomuru--꿈꾸던-어른이-되었나요"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Asrar - Afghan Jalebi (Ya Baba)",
+   "rank": null,
+   "value": 7704558,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-asrar--afghan-jalebi"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Shashwat Sachdev - Vaari Jaavan (From \"Dhurandhar The Revenge\")",
+   "rank": null,
+   "value": 7688251,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-shashwat-sachdev--vaari-jaavan"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Aventura - Dile al Amor",
+   "rank": null,
+   "value": 7583590,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-aventura--dile-al-amor"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Frontera - EL AMOR DE SU VIDA",
+   "rank": null,
+   "value": 7535657,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-frontera--el-amor-de-su-vida"
+  },
+  {
+   "platform": "youtube",
+   "raw": "D Naveen - 80 Lakh",
+   "rank": null,
+   "value": 7511444,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-d-naveen--80-lakh"
+  },
+  {
+   "platform": "youtube",
+   "raw": "KR$NA - Boom Shaka",
+   "rank": null,
+   "value": 7475784,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-krsna--boom-shaka"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Junior H - DEMENCIA",
+   "rank": null,
+   "value": 7365870,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-junior-h--demencia"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Mustafa Zahid - Maine Khud Ko",
+   "rank": null,
+   "value": 7116757,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mustafa-zahid--maine-khud-ko"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Anweshaa - Jalte Diye",
+   "rank": null,
+   "value": 6921827,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-anweshaa--jalte-diye"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Aykut Aksöz - Yüreğime mi Sorsam?",
+   "rank": null,
+   "value": 6907117,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-aykut-aksoz--yuregime-mi-sorsam"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Aventura - Ella y Yo (feat. Don Omar)",
+   "rank": null,
+   "value": 6601660,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-aventura--ella-y-yo"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Farhan Saeed - Thodi Der",
+   "rank": null,
+   "value": 6585480,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-farhan-saeed--thodi-der"
+  },
+  {
+   "platform": "youtube",
+   "raw": "jeninho - Peão Todo Tatuado",
+   "rank": null,
+   "value": 6579366,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-jeninho--peao-todo-tatuado"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Siri Xander - Pesamale",
+   "rank": null,
+   "value": 6555910,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-siri-xander--pesamale"
+  },
+  {
+   "platform": "youtube",
+   "raw": "The Weeknd - Save Your Tears",
+   "rank": null,
+   "value": 6465495,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-the-weeknd--save-your-tears"
+  },
+  {
+   "platform": "youtube",
+   "raw": "EBiDAN Ebisu Gakuen Boys Club - Yes! 東京 (feat. SUPER DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
+   "rank": null,
+   "value": 6408419,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ebidan-ebisu-gakuen-boys-club--yes-東京"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Alok Kumar - आई है दिवाली",
+   "rank": null,
+   "value": 6063589,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-alok-kumar--आई-ह-द-व-ल"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ashish Yadav - DHORI PE NIMBU",
+   "rank": null,
+   "value": 5971525,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ashish-yadav--dhori-pe-nimbu"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Shashwat Sachdev - Lutt Le Gaya",
+   "rank": null,
+   "value": 5857599,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-shashwat-sachdev--lutt-le-gaya"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Thiago Navarro Music - Bonito, Bonito",
+   "rank": null,
+   "value": 5856809,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-thiago-navarro-music--bonito-bonito"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Anand Bhaskar - Vaaroon Forever",
+   "rank": null,
+   "value": 5716996,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-anand-bhaskar--vaaroon-forever"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ilaiyaraaja - Kalyana Virundhu",
+   "rank": null,
+   "value": 5637191,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ilaiyaraaja--kalyana-virundhu"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Romeo Santos - La Diabla/Mi Santa (feat. Tomatito)",
+   "rank": null,
+   "value": 5615608,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-romeo-santos--la-diabla-mi-santa"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Saurav Srisan - Rathinamo (Female Version)",
+   "rank": null,
+   "value": 5610133,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-saurav-srisan--rathinamo"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Brytiago - Estoy Pa' Ti",
+   "rank": null,
+   "value": 5575712,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-brytiago--estoy-pa-ti"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Pawan Singh - बबुआन",
+   "rank": null,
+   "value": 5571229,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-pawan-singh--बब-आन"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ninaada Nayak - Eru Peru Hrudaya",
+   "rank": null,
+   "value": 5523113,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ninaada-nayak--eru-peru-hrudaya"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Kavita Krishnamurthy - Achchi Lagti Ho",
+   "rank": null,
+   "value": 5459562,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-kavita-krishnamurthy--achchi-lagti-ho"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Bobby Pulido - Desvelado",
+   "rank": null,
+   "value": 5445696,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bobby-pulido--desvelado"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Los Dareyes De La Sierra - MATCHA",
+   "rank": null,
+   "value": 5417288,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-los-dareyes-de-la-sierra--matcha"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Shilpi Raj - Barbadi Hoi",
+   "rank": null,
+   "value": 5379415,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-shilpi-raj--barbadi-hoi"
+  },
+  {
+   "platform": "youtube",
+   "raw": "M!LK - ザッツ！超常",
+   "rank": null,
+   "value": 5316509,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-m-lk--サ-ッツ-超常"
+  },
+  {
+   "platform": "youtube",
+   "raw": "CountryBeat - Um Peão Desse (Live)",
+   "rank": null,
+   "value": 5311683,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-countrybeat--um-peao-desse-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Eypio - Şahidim",
+   "rank": null,
+   "value": 5310698,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-eypio--sahidim"
+  },
+  {
+   "platform": "youtube",
+   "raw": "G. V. Prakash Kumar - YAALALO YAALALO",
+   "rank": null,
+   "value": 5282325,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-g-v-prakash-kumar--yaalalo-yaalalo"
+  },
+  {
+   "platform": "youtube",
+   "raw": "MC Leozinho ZS - Ta Pedindo Toma",
+   "rank": null,
+   "value": 5239913,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mc-leozinho-zs--ta-pedindo-toma"
+  },
+  {
+   "platform": "youtube",
+   "raw": "MERO - Olurmusun?",
+   "rank": null,
+   "value": 5236739,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mero--olurmusun"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Pawan Singh - Bihari Ke Dum",
+   "rank": null,
+   "value": 5179388,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-pawan-singh--bihari-ke-dum"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Anand Raj Anand - Kiya Kiya",
+   "rank": null,
+   "value": 5153984,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-anand-raj-anand--kiya-kiya"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ruchika Jangir - 4G Ka Jamana",
+   "rank": null,
+   "value": 5040507,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ruchika-jangir--4g-ka-jamana"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Niche - Nuestro Sueño",
+   "rank": null,
+   "value": 5019108,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-niche--nuestro-sueno"
+  },
+  {
+   "platform": "youtube",
+   "raw": "BLOK3 - Değiştiremezsin Yazılmışsa",
+   "rank": null,
+   "value": 4934809,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-blok3--degistiremezsin-yazılmıssa"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Sonu Nigam - Allah Kare Dil Na Lagey Kisise",
+   "rank": null,
+   "value": 4924563,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sonu-nigam--allah-kare-dil-na-lagey-kisise"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Cheema Y - California Love",
+   "rank": null,
+   "value": 4888260,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-cheema-y--california-love"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Sushin Shyam - Aeroplane",
+   "rank": null,
+   "value": 4766742,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sushin-shyam--aeroplane"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zoé - Luna (En Vivo)",
+   "rank": null,
+   "value": 4720795,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-zoe--luna-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Vishal-Shekhar - Chammak Challo",
+   "rank": null,
+   "value": 4668413,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-vishal-shekhar--chammak-challo"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Danilo e Davi - Apaga Apaga Apaga (Ao Vivo)",
+   "rank": null,
+   "value": 4646521,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-danilo-e-davi--apaga-apaga-apaga-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Victor Mendivil - Cansada (feat. Victoria Mendivil)",
+   "rank": null,
+   "value": 4612602,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-victor-mendivil--cansada"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Dalvin La Melodia - Alma Rota",
+   "rank": null,
+   "value": 4584599,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-dalvin-la-melodia--alma-rota"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zack Knight - Bom Diggy (DJ Chetas Remix)",
+   "rank": null,
+   "value": 4559752,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-zack-knight--bom-diggy-remix"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Dhvani Bhanushali - Vaaste",
+   "rank": null,
+   "value": 4491071,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-dhvani-bhanushali--vaaste"
+  },
+  {
+   "platform": "youtube",
+   "raw": "A. R. Rahman - Tere Bina",
+   "rank": null,
+   "value": 4476431,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-a-r-rahman--tere-bina"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Baani Sandhu - 8 Parche (Remix)",
+   "rank": null,
+   "value": 4461568,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-baani-sandhu--8-parche-remix"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Bestie - 연애의 조건",
+   "rank": null,
+   "value": 4429375,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bestie--연애의-조건"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Shaarib Toshi - Saanson Ko",
+   "rank": null,
+   "value": 4429003,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-shaarib-toshi--saanson-ko"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Mannu Pahari - Uncha Nicha Rasta (feat. Bharti Choudhary)",
+   "rank": null,
+   "value": 4423151,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mannu-pahari--uncha-nicha-rasta"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Firme - Cuando Yo Me Muera",
+   "rank": null,
+   "value": 4419834,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-firme--cuando-yo-me-muera"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ahiyan - Kralın Kızı",
+   "rank": null,
+   "value": 4376304,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ahiyan--kralın-kızı"
+  },
+  {
+   "platform": "youtube",
+   "raw": "La Juntada De Los Artistas - Que lloro/ La Pregunta/ Como estas/ Te vas",
+   "rank": null,
+   "value": 4365425,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-la-juntada-de-los-artistas--que-lloro-la-pregunta-como-estas-te-vas"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Rauw Alejandro - El Efecto (Remix) (feat. Lyanno, Bryant Myers & Dalex)",
+   "rank": null,
+   "value": 4325568,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-rauw-alejandro--el-efecto-remix"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Sajid-Wajid - Surili Akhiyon Wale",
+   "rank": null,
+   "value": 4312837,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sajid-wajid--surili-akhiyon-wale"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Bora Duran - Döndüm",
+   "rank": null,
+   "value": 4285132,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bora-duran--dondum"
+  },
+  {
+   "platform": "youtube",
+   "raw": "NATTANZINHO - Aproveita Que Eu Tô Brigado (Ao Vivo)",
+   "rank": null,
+   "value": 4282247,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-nattanzinho--aproveita-que-eu-to-brigado-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "XG - DEPENDS",
+   "rank": null,
+   "value": 4264093,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-xg--depends"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Lacuna Coil - Shree Hanuman Chalisa",
+   "rank": null,
+   "value": 4235598,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-lacuna-coil--shree-hanuman-chalisa"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Farmani Naaz - Kari Thi Mohabbat May June Me (feat. Jahar Bhaiya)",
+   "rank": null,
+   "value": 4213090,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-farmani-naaz--kari-thi-mohabbat-may-june-me"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Manish Sonipat Aala - Aakh Ye Taalibaani (feat. Bali Sharma & Vampire )",
+   "rank": null,
+   "value": 4194531,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-manish-sonipat-aala--aakh-ye-taalibaani"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Jasmine Sandlas - LAAVAN",
+   "rank": null,
+   "value": 4157831,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-jasmine-sandlas--laavan"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Polo Montañez - Un Montón de Estrellas",
+   "rank": null,
+   "value": 4142801,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-polo-montanez--un-monton-de-estrellas"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Burak Bulut - Garson",
+   "rank": null,
+   "value": 4119259,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-burak-bulut--garson"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Alka Yagnik - Aaja Aaja",
+   "rank": null,
+   "value": 4102961,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-alka-yagnik--aaja-aaja"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Chemban Vinod - AADAME",
+   "rank": null,
+   "value": 4077519,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-chemban-vinod--aadame"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Feid - PARADIXE",
+   "rank": null,
+   "value": 4068003,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-feid--paradixe"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Sanjay Yaduvanshi - 315",
+   "rank": null,
+   "value": 3998659,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sanjay-yaduvanshi--315"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Tito Rojas - Siempre Seré",
+   "rank": null,
+   "value": 3997430,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-tito-rojas--siempre-sere"
+  },
+  {
+   "platform": "youtube",
+   "raw": "VOID - Milk Shake",
+   "rank": null,
+   "value": 3996670,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-void--milk-shake"
+  },
+  {
+   "platform": "youtube",
+   "raw": "La Santa Grifa - Table Dance",
+   "rank": null,
+   "value": 3960499,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-la-santa-grifa--table-dance"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Alka Yagnik - Aksar Is Duniya Mein",
+   "rank": null,
+   "value": 3903772,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-alka-yagnik--aksar-is-duniya-mein"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Amit Saini Rohtakiya - Kaali Gaadi",
+   "rank": null,
+   "value": 3892653,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-amit-saini-rohtakiya--kaali-gaadi"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Sajjan Adeeb - Ishqan De Lekhe",
+   "rank": null,
+   "value": 3870066,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sajjan-adeeb--ishqan-de-lekhe"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Los Socios Del Ritmo - Llorar (Live)",
+   "rank": null,
+   "value": 3858694,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-los-socios-del-ritmo--llorar-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "DJ Zinhle - Nayvee's Prayer",
+   "rank": null,
+   "value": 3849335,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-dj-zinhle--nayvees-prayer"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Alka Yagnik - ऐसी दीवानगी",
+   "rank": null,
+   "value": 3824758,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-alka-yagnik--ऐस-द-व-नग"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Feroz - Condenados",
+   "rank": null,
+   "value": 3797334,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-feroz--condenados"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Sreerama Chandra - Balma",
+   "rank": null,
+   "value": 3791464,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-sreerama-chandra--balma"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Vishal Mishra - Diwali",
+   "rank": null,
+   "value": 3790718,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-vishal-mishra--diwali"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Jósean Log - Doma",
+   "rank": null,
+   "value": 3687730,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-josean-log--doma"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Vilma Palma e Vampiros - Bye Bye",
+   "rank": null,
+   "value": 3661536,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-vilma-palma-e-vampiros--bye-bye"
+  },
+  {
+   "platform": "youtube",
+   "raw": "RESCENE - Inside Out",
+   "rank": null,
+   "value": 3567891,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-rescene--inside-out"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Firme - Al Final Del Día",
+   "rank": null,
+   "value": 3567021,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-firme--al-final-del-dia"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zezé Di Camargo - Irmão da Lua, Amigo das Estrelas",
+   "rank": null,
+   "value": 3554696,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-zeze-di-camargo--irmao-da-lua-amigo-das-estrelas"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Maluma - Cuatro Babys (feat. Trap Capos, Noriel, Bryant Myers & Juhn)",
+   "rank": null,
+   "value": 3528638,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-maluma--cuatro-babys"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Marc Seguí - Tiroteo (Remix)",
+   "rank": null,
+   "value": 3509537,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-marc-segui--tiroteo-remix"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ragal Ironbull - VALHALLA CALLING",
+   "rank": null,
+   "value": 3480311,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ragal-ironbull--valhalla-calling"
+  },
+  {
+   "platform": "youtube",
+   "raw": "BE:FIRST - NOW U KNOW",
+   "rank": null,
+   "value": 3462001,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-be-first--now-u-know"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Eugenia Quevedo - No Podrás (En Vivo) (feat. Angela & La banda de Carlitos)",
+   "rank": null,
+   "value": 3459813,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-eugenia-quevedo--no-podras-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Grupo Firme - Amor De Antes",
+   "rank": null,
+   "value": 3376897,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-grupo-firme--amor-de-antes"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Maná - Mariposa Traicionera",
+   "rank": null,
+   "value": 3369738,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mana--mariposa-traicionera"
+  },
+  {
+   "platform": "youtube",
+   "raw": "La Juntada De Los Artistas - Quien Dice",
+   "rank": null,
+   "value": 3366671,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-la-juntada-de-los-artistas--quien-dice"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Banda Clave Nueva - Cuál Adiós",
+   "rank": null,
+   "value": 3355791,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-banda-clave-nueva--cual-adios"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Don Omar - MySpace (feat. Wisin & Yandel)",
+   "rank": null,
+   "value": 3345141,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-omar--myspace"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zé Neto & Cristiano - Cadeira Cativa (Ao Vivo)",
+   "rank": null,
+   "value": 3318106,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ze-neto--cadeira-cativa-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Valesca Mayssa - Não Me Deixe Esquecer (Ao Vivo)",
+   "rank": null,
+   "value": 3315476,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-valesca-mayssa--nao-me-deixe-esquecer-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Hump Back - 拝啓、少年よ",
+   "rank": null,
+   "value": 3310891,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-hump-back--拝啓-少年よ"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Efecto Elegante - Ebrio De Amor",
+   "rank": null,
+   "value": 3287477,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-efecto-elegante--ebrio-de-amor"
+  },
+  {
+   "platform": "youtube",
+   "raw": "CRUSH - Benim Olsana",
+   "rank": null,
+   "value": 3286897,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-crush--benim-olsana"
+  },
+  {
+   "platform": "youtube",
+   "raw": "AURA - 2036",
+   "rank": null,
+   "value": 3242988,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-aura--2036"
+  },
+  {
+   "platform": "youtube",
+   "raw": "O Rei Vaqueiro - Príncipe Encantado",
+   "rank": null,
+   "value": 3237026,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-o-rei-vaqueiro--principe-encantado"
+  },
+  {
+   "platform": "youtube",
+   "raw": "W Sound - Happy Monday (W Sound 10)",
+   "rank": null,
+   "value": 3234186,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-w-sound--happy-monday"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Aria Vega - COMPA COLETO (uy_como)",
+   "rank": null,
+   "value": 3229852,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-aria-vega--compa-coleto"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Don Omar - Dutty Love (feat. Natti Natasha)",
+   "rank": null,
+   "value": 3171623,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-don-omar--dutty-love"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Omar Camacho - King of Watches",
+   "rank": null,
+   "value": 3167000,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-omar-camacho--king-of-watches"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Lil Naay - UNA BABY EN SANTIAGO",
+   "rank": null,
+   "value": 3165060,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-lil-naay--una-baby-en-santiago"
+  },
+  {
+   "platform": "youtube",
+   "raw": "ATEEZ - BAD",
+   "rank": null,
+   "value": 3162154,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ateez--bad"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Serkan Nişancı - Unutacağım",
+   "rank": null,
+   "value": 3132662,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-serkan-nisancı--unutacagım"
+  },
+  {
+   "platform": "youtube",
+   "raw": "MC Jacaré - Carnívoro",
+   "rank": null,
+   "value": 3123716,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mc-jacare--carnivoro"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Candan Erçetin - Gamsız Hayat",
+   "rank": null,
+   "value": 3122810,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-candan-ercetin--gamsız-hayat"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Igor Ferrari - MATAR PAPAI",
+   "rank": null,
+   "value": 3122482,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-igor-ferrari--matar-papai"
+  },
+  {
+   "platform": "youtube",
+   "raw": "MC VN CRIA - Ritmo Era Uma Vez",
+   "rank": null,
+   "value": 3113592,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mc-vn-cria--ritmo-era-uma-vez"
+  },
+  {
+   "platform": "youtube",
+   "raw": "dj andreoli - Menos Foco Mais Ansiedade (Ce Ta Nervosa)",
+   "rank": null,
+   "value": 3108022,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-dj-andreoli--menos-foco-mais-ansiedade"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Arcangel - Sigues Con Él",
+   "rank": null,
+   "value": 3080853,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-arcangel--sigues-con-el"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zeynep Bastık - Belki Bir Gun Ozlersin",
+   "rank": null,
+   "value": 3076595,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-zeynep-bastık--belki-bir-gun-ozlersin"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Neton Vega - Pvta Luna",
+   "rank": null,
+   "value": 3067713,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-neton-vega--pvta-luna"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Vaundy - しわあわせ",
+   "rank": null,
+   "value": 3063949,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-vaundy--しわあわせ"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ayumu Imazu - 結び",
+   "rank": null,
+   "value": 3062310,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ayumu-imazu--結ひ"
+  },
+  {
+   "platform": "youtube",
+   "raw": "IVE - Looks Can Kill",
+   "rank": null,
+   "value": 3059676,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ive--looks-can-kill"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Bobby Pulido - Se Murió De Amor",
+   "rank": null,
+   "value": 3042063,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-bobby-pulido--se-murio-de-amor"
+  },
+  {
+   "platform": "youtube",
+   "raw": "BLOK3 - KUSURA BAKMA",
+   "rank": null,
+   "value": 3022301,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-blok3--kusura-bakma"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Crush - 삐그덕 (feat. IU)",
+   "rank": null,
+   "value": 2997002,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-crush--삐그덕"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Onur Atmaca - Oy Dedim",
+   "rank": null,
+   "value": 2989786,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-onur-atmaca--oy-dedim"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Future - Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
+   "rank": null,
+   "value": 2977140,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-future--ya-hit"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Julliany Souza - Ah Jesus / Coração Igual ao Teu (Ao Vivo)",
+   "rank": null,
+   "value": 2949182,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-julliany-souza--ah-jesus-coracao-igual-ao-teu-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Serkan Nişancı - Eller Üzer",
+   "rank": null,
+   "value": 2940928,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-serkan-nisancı--eller-uzer"
+  },
+  {
+   "platform": "youtube",
+   "raw": "SOYEON - 퇴사할게여",
+   "rank": null,
+   "value": 2918418,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-soyeon--퇴사할게여"
+  },
+  {
+   "platform": "youtube",
+   "raw": "DJ Biel do Furduncinho - Mentira ou Verdade (feat. Ian Durso)",
+   "rank": null,
+   "value": 2917307,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-dj-biel-do-furduncinho--mentira-ou-verdade"
+  },
+  {
+   "platform": "youtube",
+   "raw": "La Bella Luz - Y Que Pasó",
+   "rank": null,
+   "value": 2910895,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-la-bella-luz--y-que-paso"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Myke Towers - Te Imagino",
+   "rank": null,
+   "value": 2896923,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-myke-towers--te-imagino"
+  },
+  {
+   "platform": "youtube",
+   "raw": "CountryBeat - Pegada Bruta",
+   "rank": null,
+   "value": 2792376,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-countrybeat--pegada-bruta"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Marília Mendonça - Foi por Conveniência",
+   "rank": null,
+   "value": 2781260,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-marilia-mendonca--foi-por-conveniencia"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Tzanca Uraganu - Condeiul cu cerneala neagra",
+   "rank": null,
+   "value": 2778034,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-tzanca-uraganu--condeiul-cu-cerneala-neagra"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Hermanos Espinoza - FREESTYLE",
+   "rank": null,
+   "value": 2775160,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-hermanos-espinoza--freestyle"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Natanzinho Lima - Até Quando (Ao Vivo)",
+   "rank": null,
+   "value": 2761758,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-natanzinho-lima--ate-quando-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "KARM6 - İki Yüzlü",
+   "rank": null,
+   "value": 2748965,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-karm6--iki-yuzlu"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zé Neto & Cristiano - Plano C (Ao Vivo)",
+   "rank": null,
+   "value": 2732340,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-ze-neto--plano-c-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Los Ángeles Azules - Amor A Primera Vista (feat. Horacio Palencia)",
+   "rank": null,
+   "value": 2725180,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-los-angeles-azules--amor-a-primera-vista"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Poizi - Başımda Belalar",
+   "rank": null,
+   "value": 2702099,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-poizi--basımda-belalar"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Diovane Severo - Vai Matar Papai",
+   "rank": null,
+   "value": 2696253,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-diovane-severo--vai-matar-papai"
+  },
+  {
+   "platform": "youtube",
+   "raw": "730 Huncho - Mami",
+   "rank": null,
+   "value": 2692500,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-730-huncho--mami"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Hadise - Ara Beni",
+   "rank": null,
+   "value": 2666733,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-hadise--ara-beni"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Los Lara - Enamorado de la Muerte",
+   "rank": null,
+   "value": 2657811,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-los-lara--enamorado-de-la-muerte"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Eypio - Sana Rağmen",
+   "rank": null,
+   "value": 2648824,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-eypio--sana-ragmen"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Netto Brito - A Cena",
+   "rank": null,
+   "value": 2637630,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-netto-brito--a-cena"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Netto Brito - Tomara",
+   "rank": null,
+   "value": 2586964,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-netto-brito--tomara"
+  },
+  {
+   "platform": "youtube",
+   "raw": "MC Jvila - Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
+   "rank": null,
+   "value": 2581306,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-mc-jvila--puxa-o-lanca"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Felipe e Rodrigo - Ignora (Ao Vivo)",
+   "rank": null,
+   "value": 2571182,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-felipe-e-rodrigo--ignora-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Calle 24 - ⁠Noche Perfecta",
+   "rank": null,
+   "value": 2562694,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-calle-24--noche-perfecta"
+  },
+  {
+   "platform": "youtube",
+   "raw": "O Rei Vaqueiro - Super Herói (Ao Vivo)",
+   "rank": null,
+   "value": 2548035,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-o-rei-vaqueiro--super-heroi-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Netto Brito - Se Eu Te Perdoar",
+   "rank": null,
+   "value": 2542674,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-netto-brito--se-eu-te-perdoar"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Pedro Sampaio - JETSKI",
+   "rank": null,
+   "value": 2533236,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-pedro-sampaio--jetski"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Kenshi Yonezu - Lemon",
+   "rank": null,
+   "value": 2529299,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-kenshi-yonezu--lemon"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Zezé Di Camargo & Luciano - Pra Não Pensar em Você (Ao Vivo)",
+   "rank": null,
+   "value": 2523804,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-zeze-di-camargo--pra-nao-pensar-em-voce-live"
+  },
+  {
+   "platform": "youtube",
+   "raw": "La Bella Luz - No Voy a Llorar",
+   "rank": null,
+   "value": 2504040,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-la-bella-luz--no-voy-a-llorar"
+  },
+  {
+   "platform": "youtube",
+   "raw": "EO LP - Rebola pro Teu Soldado (feat. EO SM)",
+   "rank": null,
+   "value": 2497495,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-eo-lp--rebola-pro-teu-soldado"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Guns N' Roses - November Rain",
+   "rank": null,
+   "value": 2487540,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-guns-n-roses--november-rain"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Colmillo Norteño - Sueño Guajiro",
+   "rank": null,
+   "value": 2473456,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-colmillo-norteno--sueno-guajiro"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Køddy G - Bachateo",
+   "rank": null,
+   "value": 2471878,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-køddy-g--bachateo"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Heitor Santos - Noite Fracassada",
+   "rank": null,
+   "value": 2451704,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-heitor-santos--noite-fracassada"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Lezcano Alan - PERRA",
+   "rank": null,
+   "value": 2447408,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-lezcano-alan--perra"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Akon - Smack That (feat. Eminem)",
+   "rank": null,
+   "value": 2438948,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-akon--smack-that"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Carín León - QUE VUELVAS",
+   "rank": null,
+   "value": 2434270,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-carin-leon--que-vuelvas"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Maria Becerra - TÚ SIN YO",
+   "rank": null,
+   "value": 2421959,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-maria-becerra--tu-sin-yo"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Cardenales De Nuevo León - Belleza De Cantina",
+   "rank": null,
+   "value": 2416024,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-cardenales-de-nuevo-leon--belleza-de-cantina"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Blessd - CAPCANA COCOA",
+   "rank": null,
+   "value": 2410911,
+   "reason": "no_candidate",
+   "candidates": [],
+   "createdId": "n-blessd--capcana-cocoa"
+  }
+ ],
+ "fuzzy": [
+  {
+   "platform": "apple",
+   "raw": "Ashe - Stop The Wedding",
+   "matchedTo": "sp-3zOYmiNOuyDL0ClxJcEJ0T",
+   "matchedTitle": "Stop The Wedding!",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "apple",
+   "raw": "Ariana Grande - hate that i made you love me",
+   "matchedTo": "sp-20jbSiX29FDX4oQxBXyUEi",
+   "matchedTitle": "hate that i made you love me",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "apple",
+   "raw": "ADÉLA - Ain't In LA",
+   "matchedTo": "sp-02HyFYmpzt02VJ8k0CqxKj",
+   "matchedTitle": "Ain't In LA",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "apple",
+   "raw": "Ed Sheeran & Elton John - Merry Christmas",
+   "matchedTo": "sp-0hz5PNF2wejwUKCMpesQWt",
+   "matchedTitle": "Merry Christmas",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "apple",
+   "raw": "Kelly Clarkson & Ariana Grande - Santa, Can't You Hear Me",
+   "matchedTo": "sp-2O3MQ6H3gjrIWDcpeTrikT",
+   "matchedTitle": "Santa, Can’t You Hear Me",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Dua Lipa - Training Season",
+   "matchedTo": "sp-5b5cPscqVEMChvDqscVw26",
+   "matchedTitle": "Training Season",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Ashe - Stop The Wedding!",
+   "matchedTo": "sp-3zOYmiNOuyDL0ClxJcEJ0T",
+   "matchedTitle": "Stop The Wedding!",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Santan Dave - Raindance",
+   "matchedTo": "sp-3oTuTpF1F3A7rEC6RKsMRz",
+   "matchedTitle": "Raindance",
+   "method": "fuzzy"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Katy Perry - The One That Got Away",
+   "matchedTo": "sp-2009X8GyWTqyxIdzAEYW6N",
+   "matchedTitle": "The One That Got Away",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Olivia Rodrigo - expectations",
+   "matchedTo": "sp-3XmwAZpIMNpTJy8faw3ajD",
+   "matchedTitle": "expectations",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "A. R. Rahman - Ravana Tandav",
+   "matchedTo": "n-a-r-rahman--ravana-tandava",
+   "matchedTitle": "Ravana Tandava (Kannada)",
+   "method": "fuzzy"
+  },
+  {
+   "platform": "youtube",
+   "raw": "João Gustavo e Murilo - Postinho de Gasolina",
+   "matchedTo": "sp-0xXYRMvxCUBKWVptybXSjB",
+   "matchedTitle": "Postinho de Gasolina",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Lady Gaga - Die With A Smile",
+   "matchedTo": "sp-2plbrEY59IikOBgBGLjaoe",
+   "matchedTitle": "Die With A Smile",
+   "method": "ambiguous"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Chemban Vinod Jose - AADAME",
+   "matchedTo": "n-chemban-vinod--aadame",
+   "matchedTitle": "AADAME",
+   "method": "fuzzy"
+  },
+  {
+   "platform": "youtube",
+   "raw": "Chris Isaak - Wicked Game",
+   "matchedTo": "sp-2y42xAsl6dfMeVXQgOYsUw",
+   "matchedTitle": "Wicked Game",
+   "method": "ambiguous"
+  }
+ ]
+}
