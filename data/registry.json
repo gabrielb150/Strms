@@ -77,6 +77,7 @@
    }
   },
   "0ECwFtbIWEVNwjlrfc6xoL": {
+   "country": "US",
    "name": "Eagles",
    "platformIds": {
     "spotify": "0ECwFtbIWEVNwjlrfc6xoL"
@@ -102,6 +103,7 @@
    }
   },
   "0JXiS2FrAg3wQYJHcmZdrc": {
+   "country": "US",
    "name": "B. Swanson Quartet",
    "platformIds": {
     "spotify": "0JXiS2FrAg3wQYJHcmZdrc"
@@ -112,6 +114,12 @@
    "name": "Zain Zohaib",
    "platformIds": {
     "spotify": "0M4wzwZKh9SSHkOXYNvQlP"
+   }
+  },
+  "0MHgLfmQdutffmvWe5XBTN": {
+   "name": "Burl Ives",
+   "platformIds": {
+    "spotify": "0MHgLfmQdutffmvWe5XBTN"
    }
   },
   "0NIIxcxNHmOoyBx03SfTCD": {
@@ -261,6 +269,12 @@
     "spotify": "0nhDd1RWjZ6SDV1Vg1Ku2Q"
    }
   },
+  "0oK8UXKZbQezeRhE0KeBAV": {
+   "name": "Henri René and His Orchestra",
+   "platformIds": {
+    "spotify": "0oK8UXKZbQezeRhE0KeBAV"
+   }
+  },
   "0oOet2f43PA68X5RxKobEy": {
    "country": "IN",
    "name": "Shreya Ghoshal",
@@ -340,6 +354,12 @@
     "spotify": "18Y28RRuXPliKAa253retJ"
    }
   },
+  "1AwO9pWEBSBoWdEZu28XDC": {
+   "name": "Eartha Kitt",
+   "platformIds": {
+    "spotify": "1AwO9pWEBSBoWdEZu28XDC"
+   }
+  },
   "1Cs0zKBU1kc0i8ypK3B9ai": {
    "name": "David Guetta",
    "platformIds": {
@@ -414,6 +434,7 @@
    }
   },
   "1Mxqyy3pSjf8kZZL4QVxS0": {
+   "country": "US",
    "name": "Frank Sinatra",
    "platformIds": {
     "spotify": "1Mxqyy3pSjf8kZZL4QVxS0"
@@ -445,6 +466,12 @@
    "name": "Kali Uchis",
    "platformIds": {
     "spotify": "1U1el3k54VvEUzo3ybLPlM"
+   }
+  },
+  "1UTPBmNbXNTittyMJrNkvw": {
+   "name": "Blake Shelton",
+   "platformIds": {
+    "spotify": "1UTPBmNbXNTittyMJrNkvw"
    }
   },
   "1WtceoonufhxRc6AnUSbat": {
@@ -494,6 +521,13 @@
     "spotify": "1cK2Abwkni7m51wJCSGllN"
    }
   },
+  "1cYhx7ZOhYoVmnDPb9KMwo": {
+   "country": "BR",
+   "name": "Mc Davi",
+   "platformIds": {
+    "spotify": "1cYhx7ZOhYoVmnDPb9KMwo"
+   }
+  },
   "1eIYP01ZLPKEExhcV6xFgt": {
    "country": "BR",
    "name": "Grelo",
@@ -526,6 +560,13 @@
    "name": "Gigi Perez",
    "platformIds": {
     "spotify": "1iCnM8foFssWlPRLfAbIwo"
+   }
+  },
+  "1mV9h1AwhRXSjBFcYpajgY": {
+   "country": "BR",
+   "name": "Mc Lele JP",
+   "platformIds": {
+    "spotify": "1mV9h1AwhRXSjBFcYpajgY"
    }
   },
   "1oSPZhvZMIrWW5I41kPkkY": {
@@ -678,10 +719,23 @@
     "spotify": "293zczrfYafIItmnmM3coR"
    }
   },
+  "29u3JaZVRn9ICRK7M82Ynr": {
+   "name": "DLIMA7",
+   "platformIds": {
+    "spotify": "29u3JaZVRn9ICRK7M82Ynr"
+   }
+  },
   "2A3i7OnSUdZB3FXX5Qv3Wp": {
    "name": "DJ Dael",
    "platformIds": {
     "spotify": "2A3i7OnSUdZB3FXX5Qv3Wp"
+   }
+  },
+  "2AdUWxNm17kkGZiPGuorth": {
+   "country": "BR",
+   "name": "MC Mari",
+   "platformIds": {
+    "spotify": "2AdUWxNm17kkGZiPGuorth"
    }
   },
   "2AfmfGFbe0A0WsTYm0SDTx": {
@@ -743,6 +797,13 @@
     "spotify": "2MqhkhX4npxDZ62ObR5ELO"
    }
   },
+  "2NCGI6dLTxLdI9XHdv7QfM": {
+   "country": "US",
+   "name": "The Andrews Sisters",
+   "platformIds": {
+    "spotify": "2NCGI6dLTxLdI9XHdv7QfM"
+   }
+  },
   "2Q3eZMfDQgT8MhPowKFXYO": {
    "name": "t.A.T.u.",
    "platformIds": {
@@ -761,6 +822,12 @@
    "name": "Noah Kahan",
    "platformIds": {
     "spotify": "2RQXRUsr4IW1f3mKyKsy4B"
+   }
+  },
+  "2VHxdmlEtPaC9BIWOSTeon": {
+   "name": "GDEE",
+   "platformIds": {
+    "spotify": "2VHxdmlEtPaC9BIWOSTeon"
    }
   },
   "2WjzL05RyqIk5n53sZc9nf": {
@@ -798,6 +865,7 @@
    }
   },
   "2f8xoxornfSw6ePzgyM9NO": {
+   "country": "BR",
    "name": "MC Jvila",
    "platformIds": {
     "spotify": "2f8xoxornfSw6ePzgyM9NO"
@@ -808,6 +876,13 @@
    "name": "Tulus",
    "platformIds": {
     "spotify": "2iDVt6mFbtbDEZG5ax0dTi"
+   }
+  },
+  "2iK1rsbYstkSVn57M4s8ut": {
+   "country": "BR",
+   "name": "Gaab",
+   "platformIds": {
+    "spotify": "2iK1rsbYstkSVn57M4s8ut"
    }
   },
   "2jw70GZXlAI8QzWeY2bgRc": {
@@ -861,6 +936,13 @@
    "name": "Tom Odell",
    "platformIds": {
     "spotify": "2txHhyCwHjUEpJjWrEyqyX"
+   }
+  },
+  "2wzMOQwNT6ZvVB4amvhFAH": {
+   "country": "GB",
+   "name": "The Pogues",
+   "platformIds": {
+    "spotify": "2wzMOQwNT6ZvVB4amvhFAH"
    }
   },
   "2yCnfrc4kI0XxzqLUMPiBk": {
@@ -1045,6 +1127,13 @@
     "spotify": "3MMDw11m6HJrXlGOE3honc"
    }
   },
+  "3NlsBPwqJuDgtXZ2rv5Dmq": {
+   "country": "US",
+   "name": "Ye",
+   "platformIds": {
+    "spotify": "3NlsBPwqJuDgtXZ2rv5Dmq"
+   }
+  },
   "3Nrfpe0tUJi4K4DXYWgMUX": {
    "country": "KR",
    "name": "BTS",
@@ -1151,6 +1240,12 @@
    "name": "Mc Iguinho Ct",
    "platformIds": {
     "spotify": "3oAVbOfRvgOoCAEKnpohSo"
+   }
+  },
+  "3oDbviiivRWhXwIE8hxkVV": {
+   "name": "The Beach Boys",
+   "platformIds": {
+    "spotify": "3oDbviiivRWhXwIE8hxkVV"
    }
   },
   "3qm84nBOXUEQ2vnTfUTTFC": {
@@ -1319,6 +1414,13 @@
     "spotify": "4V8LLVI7PbaPR0K2TGSxFF"
    }
   },
+  "4WnO2VmlwdTX77ANsThWLQ": {
+   "country": "KR",
+   "name": "CODE KUNST",
+   "platformIds": {
+    "spotify": "4WnO2VmlwdTX77ANsThWLQ"
+   }
+  },
   "4Z8W4fKeB5YxbusRsdQVPb": {
    "country": "GB",
    "name": "Radiohead",
@@ -1344,6 +1446,13 @@
    "name": "Brenda Lee",
    "platformIds": {
     "spotify": "4cPHsZM98sKzmV26wlwD2W"
+   }
+  },
+  "4d175LvxCzxt5vHbJyv49q": {
+   "country": "BR",
+   "name": "MC Dricka",
+   "platformIds": {
+    "spotify": "4d175LvxCzxt5vHbJyv49q"
    }
   },
   "4e0nWw2r4BoQSKPQ2zpU13": {
@@ -1398,6 +1507,12 @@
    "name": "Ovi",
    "platformIds": {
     "spotify": "4o0NtnL2m0lzZmEdRas1qv"
+   }
+  },
+  "4o3iHfv6VQMClnSGkieKh5": {
+   "name": "Davi Motta",
+   "platformIds": {
+    "spotify": "4o3iHfv6VQMClnSGkieKh5"
    }
   },
   "4oLeXFyACqeem2VImYeBFe": {
@@ -1460,6 +1575,12 @@
    "name": "G.A",
    "platformIds": {
     "spotify": "4yFJeWVY6IZLc5KcYCvtBE"
+   }
+  },
+  "4yiQZ8tQPux8cPriYMWUFP": {
+   "name": "Gwen Stefani",
+   "platformIds": {
+    "spotify": "4yiQZ8tQPux8cPriYMWUFP"
    }
   },
   "4yvcSjfu4PC0CYQyLy4wSq": {
@@ -1813,6 +1934,7 @@
    }
   },
   "69UfPJgUmFFAVT740qGVZi": {
+   "country": "US",
    "name": "Ken Darby Singers",
    "platformIds": {
     "spotify": "69UfPJgUmFFAVT740qGVZi"
@@ -1829,6 +1951,13 @@
    "name": "Feist",
    "platformIds": {
     "spotify": "6CWTBjOJK75cTE8Xv8u1kj"
+   }
+  },
+  "6HaGTQPmzraVmaVxvz6EUc": {
+   "country": "KR",
+   "name": "Jung Kook",
+   "platformIds": {
+    "spotify": "6HaGTQPmzraVmaVxvz6EUc"
    }
   },
   "6Ip8FS7vWT1uKkJSweANQK": {
@@ -1859,6 +1988,12 @@
     "spotify": "6P5NO5hzJbuOqSdyPB7SJM"
    }
   },
+  "6Sa4YbwEdGlfVSJMF1Lp67": {
+   "name": "Roy Blair",
+   "platformIds": {
+    "spotify": "6Sa4YbwEdGlfVSJMF1Lp67"
+   }
+  },
   "6U1dV7aL68N7Gb0Naq34V5": {
    "country": "US",
    "name": "REI AMI",
@@ -1877,6 +2012,13 @@
    "name": "The Hunger Games",
    "platformIds": {
     "spotify": "6UdECsev3yuXe2rfLrdDiF"
+   }
+  },
+  "6UlNIFEuWlBqb4TvlVCekq": {
+   "country": "GB",
+   "name": "Kirsty MacColl",
+   "platformIds": {
+    "spotify": "6UlNIFEuWlBqb4TvlVCekq"
    }
   },
   "6VuMaDnrHyPL1p4EHjYLi7": {
@@ -1927,6 +2069,7 @@
    }
   },
   "6ZjFtWeHP9XN7FeKSUe80S": {
+   "country": "US",
    "name": "Bing Crosby",
    "platformIds": {
     "spotify": "6ZjFtWeHP9XN7FeKSUe80S"
@@ -1982,6 +2125,13 @@
    "name": "Lord Huron",
    "platformIds": {
     "spotify": "6ltzsmQQbmdoHHbLZ4ZN25"
+   }
+  },
+  "6nB0iY1cjSY1KyhYyuIIKH": {
+   "country": "GB",
+   "name": "FKA twigs",
+   "platformIds": {
+    "spotify": "6nB0iY1cjSY1KyhYyuIIKH"
    }
   },
   "6olE6TJLqED3rqDCT0FyPh": {
@@ -2063,6 +2213,7 @@
    }
   },
   "735L650pvygCZZlPMyHqsN": {
+   "country": "US",
    "name": "John Scott Trotter & His Orchestra",
    "platformIds": {
     "spotify": "735L650pvygCZZlPMyHqsN"
@@ -2175,6 +2326,13 @@
     "spotify": "7K78lVZ8XzkjfRSI7570FF"
    }
   },
+  "7Lmrb6KcIzfkmgbtokjsAL": {
+   "country": "BR",
+   "name": "Mc Don Juan",
+   "platformIds": {
+    "spotify": "7Lmrb6KcIzfkmgbtokjsAL"
+   }
+  },
   "7Ln80lUS6He07XvHI8qqHH": {
    "country": "GB",
    "name": "Arctic Monkeys",
@@ -2222,6 +2380,26 @@
     "spotify": "7fObcBw9VM3x7ntWKCYl0z"
    }
   },
+  "7gIeuq2qBfYhO1budb6TSQ": {
+   "country": "BR",
+   "name": "DG e Batidão Stronda",
+   "platformIds": {
+    "spotify": "7gIeuq2qBfYhO1budb6TSQ"
+   }
+  },
+  "7gOdHgIoIKoe4i9Tta6qdD": {
+   "country": "US",
+   "name": "Jonas Brothers",
+   "platformIds": {
+    "spotify": "7gOdHgIoIKoe4i9Tta6qdD"
+   }
+  },
+  "7gW0r5CkdEUMm42w9XpyZO": {
+   "name": "Laufey",
+   "platformIds": {
+    "spotify": "7gW0r5CkdEUMm42w9XpyZO"
+   }
+  },
   "7gZu6kPnY9enEi5FvgTO4F": {
    "country": "BR",
    "name": "Felipe e Rodrigo",
@@ -2246,6 +2424,13 @@
    "name": "KPop Demon Hunters Cast",
    "platformIds": {
     "spotify": "7mW7Tv7NvywKKXqafZo0Lc"
+   }
+  },
+  "7me0S5Z40qVWj3gzyK8aC3": {
+   "country": "BR",
+   "name": "Mc Livinho",
+   "platformIds": {
+    "spotify": "7me0S5Z40qVWj3gzyK8aC3"
    }
   },
   "7n2wHs1TKAczGzO7Dd2rGr": {
@@ -2292,6 +2477,12 @@
    "name": "Dwele",
    "platformIds": {
     "spotify": "7u6LfVyYpEzMpHLL7jTyvU"
+   }
+  },
+  "7ub8q6QONytBzB5nEuq2te": {
+   "name": "Iguzin",
+   "platformIds": {
+    "spotify": "7ub8q6QONytBzB5nEuq2te"
    }
   },
   "7v4imS0moSyGdXyLgVTIV7": {
@@ -2650,6 +2841,9 @@
    "n-anuel-aa--las-mas-bonitas-son-p-tas": "sp-4vJaNTSA8fYLLLSauHmkLe",
    "n-anuel-aa--vuelve": "sp-4rKEWNZrYYo66knSxFxE2J",
    "n-arjn--kalyani-remix": "sp-2y8mkajKikV5S1PRCMQ5WL",
+   "n-don-toliver--centerstage": "sp-4yOhulDn0d2BiIfm0sgZGQ",
+   "n-don-toliver--s100-000-000": "sp-0gWLY9naoQD8EHL1BWWGt6",
+   "n-don-toliver--vogue": "sp-3QfpOyHrXIma6x7Im5n0MF",
    "n-drake--solar-eclipse": "sp-4IAWZw00ZI9DLKDjesx86u",
    "n-dua-lipa--go-easy": "sp-7koaKeYj2Xkw1vItkRUlX4",
    "n-ed-sheeran--merry-christmas": "sp-0hz5PNF2wejwUKCMpesQWt",
@@ -2931,30 +3125,6 @@
    "isrc": null,
    "platformIds": {},
    "title": "POKITO"
-  },
-  "n-don-toliver--centerstage": {
-   "artistIds": [
-    "4Gso3d4CscCijv0lmajZWs"
-   ],
-   "isrc": null,
-   "platformIds": {},
-   "title": "CENTERSTAGE"
-  },
-  "n-don-toliver--s100-000-000": {
-   "artistIds": [
-    "4Gso3d4CscCijv0lmajZWs"
-   ],
-   "isrc": null,
-   "platformIds": {},
-   "title": "$100,000,000"
-  },
-  "n-don-toliver--vogue": {
-   "artistIds": [
-    "4Gso3d4CscCijv0lmajZWs"
-   ],
-   "isrc": null,
-   "platformIds": {},
-   "title": "VOGUE"
   },
   "n-dua-lipa--new-rules": {
    "artistIds": [
@@ -3358,6 +3528,14 @@
    "isrc": null,
    "platformIds": {},
    "title": "Teri Ramjhol Bole Gi"
+  },
+  "n-michael-buble--santa-claus-is-coming-to-town": {
+   "artistIds": [
+    "1GxkXlMwML1oSg5eLPiAz3"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Santa Claus Is Coming To Town"
   },
   "n-michael-jackson--thriller-7": {
    "artistIds": [
@@ -3793,6 +3971,14 @@
    "platformIds": {},
    "title": "Just Keep Watching"
   },
+  "n-taylor-swift--christmas-tree-farm": {
+   "artistIds": [
+    "06HL4z0CvFAxyc27GXpf02"
+   ],
+   "isrc": null,
+   "platformIds": {},
+   "title": "Christmas Tree Farm"
+  },
   "n-taylor-swift--i-knew-it-i-knew-you-august-all-too-well-live": {
    "artistIds": [
     "06HL4z0CvFAxyc27GXpf02"
@@ -3980,6 +4166,17 @@
     "spotify": "04aigH9HRGebQZu1JAN6X1"
    },
    "title": "Take on Me - 2015 Remaster"
+  },
+  "sp-04vLj9QUXoKdRlsp3gkURo": {
+   "artistIds": [
+    "6ZjFtWeHP9XN7FeKSUe80S",
+    "2NCGI6dLTxLdI9XHdv7QfM"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "04vLj9QUXoKdRlsp3gkURo"
+   },
+   "title": "Mele Kalikimaka (Merry Christmas)"
   },
   "sp-05od2qm2MTSKCHxy1GBp5W": {
    "artistIds": [
@@ -4252,6 +4449,16 @@
    },
    "title": "Deck The Hall - Remastered 1999"
   },
+  "sp-0gWLY9naoQD8EHL1BWWGt6": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "0gWLY9naoQD8EHL1BWWGt6"
+   },
+   "title": "$100,000,000"
+  },
   "sp-0gucTLf7trAf37Ua1uAyAu": {
    "artistIds": [
     "6olE6TJLqED3rqDCT0FyPh"
@@ -4429,6 +4636,27 @@
    },
    "title": "Apocalypse"
   },
+  "sp-11P4sSu6BH2lAbWk1sL6cK": {
+   "artistIds": [
+    "3PhoLpVuITZKcymswpck5b"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "11P4sSu6BH2lAbWk1sL6cK"
+   },
+   "title": "Step Into Christmas"
+  },
+  "sp-11f2eYD4HbhibztNRczhEH": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs",
+    "7tYKF4w9nC0nq9CsPZTHyP"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "11f2eYD4HbhibztNRczhEH"
+   },
+   "title": "MSG"
+  },
   "sp-11hcBLPtbMp4aQI6zGQLub": {
    "artistIds": [
     "06HL4z0CvFAxyc27GXpf02"
@@ -4448,6 +4676,16 @@
     "spotify": "13HD3tYTiz8oSRxWzXEq7g"
    },
    "title": "Be Her"
+  },
+  "sp-13UjUPSn3ChD6935ZRNuic": {
+   "artistIds": [
+    "3oDbviiivRWhXwIE8hxkVV"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "13UjUPSn3ChD6935ZRNuic"
+   },
+   "title": "Little Saint Nick - Stereo Version"
   },
   "sp-15JINEqzVMv3SvJTAXAKED": {
    "artistIds": [
@@ -4638,6 +4876,16 @@
    },
    "title": "Dracula"
   },
+  "sp-1OjmlSFuzYflWjSMTCyTJv": {
+   "artistIds": [
+    "7gOdHgIoIKoe4i9Tta6qdD"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "1OjmlSFuzYflWjSMTCyTJv"
+   },
+   "title": "Like It's Christmas"
+  },
   "sp-1PREzVLuDT6PSE9sej4wnV": {
    "artistIds": [
     "0ys2OFYzWYB5hRDLCsBqxt",
@@ -4777,6 +5025,16 @@
     "spotify": "1fDFHXcykq4iw8Gg7s5hG9"
    },
    "title": "About You"
+  },
+  "sp-1fzIMn5fBCUIQuSYqc7VCw": {
+   "artistIds": [
+    "7v4imS0moSyGdXyLgVTIV7"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "1fzIMn5fBCUIQuSYqc7VCw"
+   },
+   "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999"
   },
   "sp-1mKXFLRA179hdOWQBwUk9e": {
    "artistIds": [
@@ -5098,6 +5356,16 @@
    },
    "title": "Rockin' Around The Christmas Tree"
   },
+  "sp-2FPfeYlrbSBR8PwCU0zaqq": {
+   "artistIds": [
+    "1Mxqyy3pSjf8kZZL4QVxS0"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "2FPfeYlrbSBR8PwCU0zaqq"
+   },
+   "title": "Have Yourself A Merry Little Christmas - Remastered"
+  },
   "sp-2FRnf9qhLbvw8fu4IBXx78": {
    "artistIds": [
     "5lpH0xAS4fVfLkACg9DAuM"
@@ -5199,6 +5467,17 @@
    },
    "title": "Santa, Can’t You Hear Me"
   },
+  "sp-2OQ6a4CfUeYskpTTgyawyJ": {
+   "artistIds": [
+    "4yiQZ8tQPux8cPriYMWUFP",
+    "1UTPBmNbXNTittyMJrNkvw"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "2OQ6a4CfUeYskpTTgyawyJ"
+   },
+   "title": "You Make It Feel Like Christmas"
+  },
   "sp-2QjOHCTQ1Jl3zawyYOpxh6": {
    "artistIds": [
     "77SW9BnxLY8rJ0RciFqkHh"
@@ -5228,6 +5507,16 @@
     "spotify": "2TE4xW3ImvpltVU0cPcKUn"
    },
    "title": "Merry Christmas Everyone"
+  },
+  "sp-2XCT6boK7AFba6av4NOIj7": {
+   "artistIds": [
+    "7gZu6kPnY9enEi5FvgTO4F"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "2XCT6boK7AFba6av4NOIj7"
+   },
+   "title": "Pós - Ao Vivo"
   },
   "sp-2a1o6ZejUi8U3wzzOtCOYw": {
    "artistIds": [
@@ -5640,6 +5929,17 @@
    },
    "title": "Neblina"
   },
+  "sp-3EO3fBZjoiiNPozbdplKJf": {
+   "artistIds": [
+    "1AwO9pWEBSBoWdEZu28XDC",
+    "0oK8UXKZbQezeRhE0KeBAV"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3EO3fBZjoiiNPozbdplKJf"
+   },
+   "title": "Santa Baby"
+  },
   "sp-3GCdLUSnKSMJhs4Tj6CV3s": {
    "artistIds": [
     "2YZyLoL8N0Wb9xBt1NhZWg",
@@ -5661,6 +5961,16 @@
     "spotify": "3K68JyPFh5fV8bdWesIqdb"
    },
    "title": "Islands in the Stream"
+  },
+  "sp-3PIDciSFdrQxSQSihim3hN": {
+   "artistIds": [
+    "4iHNK0tOyZPYnBU7nGAgpQ"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3PIDciSFdrQxSQSihim3hN"
+   },
+   "title": "Christmas (Baby Please Come Home)"
   },
   "sp-3QGsuHI8jO1Rx4JWLUh9jd": {
    "artistIds": [
@@ -5692,6 +6002,18 @@
    },
    "title": "WILDFLOWER"
   },
+  "sp-3QfpOyHrXIma6x7Im5n0MF": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs",
+    "5INjqkS1o8h1imAzPqGZBb",
+    "6nB0iY1cjSY1KyhYyuIIKH"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3QfpOyHrXIma6x7Im5n0MF"
+   },
+   "title": "VOGUE"
+  },
   "sp-3QiAAp20rPC3dcAtKtMaqQ": {
    "artistIds": [
     "43ZHCT0cAZBISjO8DG9PnE"
@@ -5711,6 +6033,17 @@
     "spotify": "3U5JVgI2x4rDyHGObzJfNf"
    },
    "title": "Unwritten"
+  },
+  "sp-3VTNVsTTu05dmTsVFrmGpK": {
+   "artistIds": [
+    "2wzMOQwNT6ZvVB4amvhFAH",
+    "6UlNIFEuWlBqb4TvlVCekq"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "3VTNVsTTu05dmTsVFrmGpK"
+   },
+   "title": "Fairytale of New York"
   },
   "sp-3VYSKGBdjbGC4owpHULCPe": {
    "artistIds": [
@@ -6232,6 +6565,16 @@
    },
    "title": "take me home (4 christmas)"
   },
+  "sp-4VnWT9DFcirLS1w90neMmM": {
+   "artistIds": [
+    "2VHxdmlEtPaC9BIWOSTeon"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "4VnWT9DFcirLS1w90neMmM"
+   },
+   "title": "Alice"
+  },
   "sp-4WFgvKVfEhb3IUAFGrutTR": {
    "artistIds": [
     "5RTLRtXjbXI2lSXc6jxlAz"
@@ -6501,6 +6844,17 @@
     "spotify": "4xoY4lZNoTjEuHsSmhgF1G"
    },
    "title": "Sesi Potret"
+  },
+  "sp-4yOhulDn0d2BiIfm0sgZGQ": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs",
+    "6Sa4YbwEdGlfVSJMF1Lp67"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "4yOhulDn0d2BiIfm0sgZGQ"
+   },
+   "title": "CENTERSTAGE"
   },
   "sp-514joG57v4yKTsfQmz7stz": {
    "artistIds": [
@@ -6781,6 +7135,16 @@
    },
    "title": "Don't Stop Believin' (2022 Remaster)"
   },
+  "sp-5TD9DWILo3k2FG7GmxyXML": {
+   "artistIds": [
+    "02gSuSAWEdWa5UOvqzjX6v"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "5TD9DWILo3k2FG7GmxyXML"
+   },
+   "title": "The End Of The World"
+  },
   "sp-5TFD2bmFKGhoCRbX61nXY5": {
    "artistIds": [
     "4q3ewBCX7sLwd24euuV69X"
@@ -6913,6 +7277,27 @@
     "spotify": "5oO3drDxtziYU2H1X23ZIp"
    },
    "title": "Love On The Brain"
+  },
+  "sp-5pgi3SjJBTZWKBZ7wj0ZCc": {
+   "artistIds": [
+    "7gIeuq2qBfYhO1budb6TSQ",
+    "7me0S5Z40qVWj3gzyK8aC3",
+    "1mV9h1AwhRXSjBFcYpajgY",
+    "2f8xoxornfSw6ePzgyM9NO",
+    "29u3JaZVRn9ICRK7M82Ynr",
+    "4o3iHfv6VQMClnSGkieKh5",
+    "7ub8q6QONytBzB5nEuq2te",
+    "1cYhx7ZOhYoVmnDPb9KMwo",
+    "7Lmrb6KcIzfkmgbtokjsAL",
+    "2iK1rsbYstkSVn57M4s8ut",
+    "4d175LvxCzxt5vHbJyv49q",
+    "2AdUWxNm17kkGZiPGuorth"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "5pgi3SjJBTZWKBZ7wj0ZCc"
+   },
+   "title": "Resenha 011"
   },
   "sp-5qqabIl2vWzo9ApSC317sa": {
    "artistIds": [
@@ -7054,6 +7439,17 @@
    },
    "title": "Dichavate"
   },
+  "sp-6DBSLZM0XwIeRtlb5RaFw7": {
+   "artistIds": [
+    "4WnO2VmlwdTX77ANsThWLQ",
+    "6HaGTQPmzraVmaVxvz6EUc"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "6DBSLZM0XwIeRtlb5RaFw7"
+   },
+   "title": "Love is Blind (Feat. Jung Kook of BTS)"
+  },
   "sp-6DH13QYXK7lKkYHSU88N48": {
    "artistIds": [
     "20wkVLutqVOYrc0kxFs7rA"
@@ -7123,6 +7519,16 @@
     "spotify": "6K4t31amVTZDgR3sKmwUJJ"
    },
    "title": "The Less I Know The Better"
+  },
+  "sp-6MyfAIsVkBoDHRmkPvNuW4": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "6MyfAIsVkBoDHRmkPvNuW4"
+   },
+   "title": "DONCHELLA"
   },
   "sp-6QFCMUUq1T2Vf5sFUXcuQ7": {
    "artistIds": [
@@ -7277,6 +7683,16 @@
    },
    "title": "BIRDS OF A FEATHER"
   },
+  "sp-6eODMWDVi22dpEZJoqg5h7": {
+   "artistIds": [
+    "7gW0r5CkdEUMm42w9XpyZO"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "6eODMWDVi22dpEZJoqg5h7"
+   },
+   "title": "Winter Wonderland"
+  },
   "sp-6epn3r7S14KUqlReYr77hA": {
    "artistIds": [
     "1uNFoZAHBGtllmzznpCI3s",
@@ -7400,6 +7816,16 @@
    },
    "title": "So Easy (To Fall In Love)"
   },
+  "sp-6tNBKI8Bw6VQcraQ5x1Hcb": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "6tNBKI8Bw6VQcraQ5x1Hcb"
+   },
+   "title": "Party With The Boys"
+  },
   "sp-6tjituizSxwSmBB5vtgHZE": {
    "artistIds": [
     "1GxkXlMwML1oSg5eLPiAz3"
@@ -7470,6 +7896,16 @@
    },
    "title": "Orbiter"
   },
+  "sp-77khP2fIVhSW23NwxrRluh": {
+   "artistIds": [
+    "0MHgLfmQdutffmvWe5XBTN"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "77khP2fIVhSW23NwxrRluh"
+   },
+   "title": "A Holly Jolly Christmas - Single Version"
+  },
   "sp-79RJg6MqIJlBuedcMqB9F0": {
    "artistIds": [
     "4G9NDjRyZFDlJKMRL8hx3S"
@@ -7532,6 +7968,17 @@
     "spotify": "7D0RhFcb3CrfPuTJ0obrod"
    },
    "title": "Sparks"
+  },
+  "sp-7FKAhyZfK8DX3C9TuVDw9j": {
+   "artistIds": [
+    "4Gso3d4CscCijv0lmajZWs",
+    "3NlsBPwqJuDgtXZ2rv5Dmq"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "7FKAhyZfK8DX3C9TuVDw9j"
+   },
+   "title": "NEW LIFE"
   },
   "sp-7G8EmDx7L5zRHb6rBJDqEG": {
    "artistIds": [
@@ -7879,6 +8326,16 @@
     "spotify": "7ySUcLPVX7KudhnmNcgY2D"
    },
    "title": "S&M"
+  },
+  "sp-7yogx3TwxGwSxO2QITsT2q": {
+   "artistIds": [
+    "74KM79TiuVKeVCqs8QtB0B"
+   ],
+   "isrc": null,
+   "platformIds": {
+    "spotify": "7yogx3TwxGwSxO2QITsT2q"
+   },
+   "title": "A Nonsense Christmas"
   },
   "sp-7yq4Qj7cqayVTp3FF9CWbm": {
    "artistIds": [

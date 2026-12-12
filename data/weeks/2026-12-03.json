@@ -2928,8 +2928,8 @@
     "spotify": "7tICCrK3CcyRFKza7yrR0z"
    }
   },
-  "n-don-toliver--vogue": {
-   "id": "n-don-toliver--vogue",
+  "sp-3QfpOyHrXIma6x7Im5n0MF": {
+   "id": "sp-3QfpOyHrXIma6x7Im5n0MF",
    "title": "VOGUE",
    "artistIds": [
     "4Gso3d4CscCijv0lmajZWs"
@@ -2938,8 +2938,8 @@
    "image": null,
    "platformIds": {}
   },
-  "n-don-toliver--centerstage": {
-   "id": "n-don-toliver--centerstage",
+  "sp-4yOhulDn0d2BiIfm0sgZGQ": {
+   "id": "sp-4yOhulDn0d2BiIfm0sgZGQ",
    "title": "CENTERSTAGE",
    "artistIds": [
     "4Gso3d4CscCijv0lmajZWs"
@@ -2948,8 +2948,8 @@
    "image": null,
    "platformIds": {}
   },
-  "n-don-toliver--s100-000-000": {
-   "id": "n-don-toliver--s100-000-000",
+  "sp-0gWLY9naoQD8EHL1BWWGt6": {
+   "id": "sp-0gWLY9naoQD8EHL1BWWGt6",
    "title": "$100,000,000",
    "artistIds": [
     "4Gso3d4CscCijv0lmajZWs"
@@ -5076,9 +5076,9 @@
   {
    "artistId": "4Gso3d4CscCijv0lmajZWs",
    "topSongIds": [
-    "n-don-toliver--vogue",
-    "n-don-toliver--centerstage",
-    "n-don-toliver--s100-000-000"
+    "sp-3QfpOyHrXIma6x7Im5n0MF",
+    "sp-4yOhulDn0d2BiIfm0sgZGQ",
+    "sp-0gWLY9naoQD8EHL1BWWGt6"
    ],
    "topSongs": [
     {
